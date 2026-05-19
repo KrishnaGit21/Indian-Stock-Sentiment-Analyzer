@@ -106,5 +106,8 @@ Do NOT use this for actual trading decisions.
 
 ---
 
-Author-
-Krishna MaheshwarI
+## 👨‍💻 Author
+
+Krishna Maheshwari
+B.Tech CSE (AI & ML)
+25BAI11074
